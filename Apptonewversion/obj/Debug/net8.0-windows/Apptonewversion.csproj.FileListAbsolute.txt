@@ -1,0 +1,16 @@
+D:\Visual Studio Projects\Apptonewversion\Apptonewversion\bin\Debug\net8.0-windows\Apptonewversion.exe
+D:\Visual Studio Projects\Apptonewversion\Apptonewversion\bin\Debug\net8.0-windows\Apptonewversion.deps.json
+D:\Visual Studio Projects\Apptonewversion\Apptonewversion\bin\Debug\net8.0-windows\Apptonewversion.runtimeconfig.json
+D:\Visual Studio Projects\Apptonewversion\Apptonewversion\bin\Debug\net8.0-windows\Apptonewversion.dll
+D:\Visual Studio Projects\Apptonewversion\Apptonewversion\bin\Debug\net8.0-windows\Apptonewversion.pdb
+D:\Visual Studio Projects\Apptonewversion\Apptonewversion\obj\Debug\net8.0-windows\Apptonewversion.Form1.resources
+D:\Visual Studio Projects\Apptonewversion\Apptonewversion\obj\Debug\net8.0-windows\Apptonewversion.csproj.GenerateResource.cache
+D:\Visual Studio Projects\Apptonewversion\Apptonewversion\obj\Debug\net8.0-windows\Apptonewversion.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual Studio Projects\Apptonewversion\Apptonewversion\obj\Debug\net8.0-windows\Apptonewversion.AssemblyInfoInputs.cache
+D:\Visual Studio Projects\Apptonewversion\Apptonewversion\obj\Debug\net8.0-windows\Apptonewversion.AssemblyInfo.cs
+D:\Visual Studio Projects\Apptonewversion\Apptonewversion\obj\Debug\net8.0-windows\Apptonewversion.csproj.CoreCompileInputs.cache
+D:\Visual Studio Projects\Apptonewversion\Apptonewversion\obj\Debug\net8.0-windows\Apptonewversion.dll
+D:\Visual Studio Projects\Apptonewversion\Apptonewversion\obj\Debug\net8.0-windows\refint\Apptonewversion.dll
+D:\Visual Studio Projects\Apptonewversion\Apptonewversion\obj\Debug\net8.0-windows\Apptonewversion.pdb
+D:\Visual Studio Projects\Apptonewversion\Apptonewversion\obj\Debug\net8.0-windows\Apptonewversion.genruntimeconfig.cache
+D:\Visual Studio Projects\Apptonewversion\Apptonewversion\obj\Debug\net8.0-windows\ref\Apptonewversion.dll
